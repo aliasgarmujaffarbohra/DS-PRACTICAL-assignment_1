@@ -1,5 +1,5 @@
 Part 1 – Store and Display Book IDs
-Name: Tanishka Bhore | Roll No: 63 | Div: 4 | Batch: 2
+Name: ALIASGAR | Roll No: 12 | Div: 4 | Batch: 1
 Write a C++ program to store the IDs of 3 library books and display all the book IDs entered by the user.
 ● ● ● main.cpp - LibraryBooks - Visual Studio Code
 C++ main.cpp ×
@@ -59,4 +59,4 @@ Book Title: Chemistry
 Book ID: 103
 Book Title: Maths
 PS D:\CPP>
->< main* Tanishka Bhore | Roll No: 63 | Div: 4 | Batch: 2 
+>< main* ALIASGAR | Roll No: 12 | Div: 4 | Batch: 1 
